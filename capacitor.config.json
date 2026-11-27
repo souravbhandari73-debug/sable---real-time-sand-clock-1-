@@ -1,0 +1,8 @@
+{
+  "appId": "com.sable.sandclock",
+  "appName": "Sable",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#050507"
+  }
+}

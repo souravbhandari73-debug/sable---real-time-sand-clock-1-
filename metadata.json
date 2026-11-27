@@ -1,0 +1,6 @@
+{
+  "name": "Sable — Real-Time Sand Clock",
+  "description": "An actual real-time working sand clock and mobile lock screen timepiece with live granular physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
